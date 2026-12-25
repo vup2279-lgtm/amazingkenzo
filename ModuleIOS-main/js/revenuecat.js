@@ -349,7 +349,7 @@ var vukenzo = {
   purchase_date: "2005-01-09T01:04:17Z",
   store: "app_store"
 };
-var duyvinh = {
+var phamvu = {
   grace_period_expires_date: null,
   purchase_date: "2005-01-09T01:04:17Z",
   product_identifier: _0x31b760(404, "!sYB"),
@@ -359,7 +359,7 @@ const match = Object.keys(mapping).find(_0x2d4787 => ua.includes(_0x2d4787));
 if (match) {
   const [key, product_id] = mapping[match];
   if (product_id) {
-    duyvinh[_0x31b760(403, "XJf3")] = product_id;
+    phamvu[_0x31b760(403, "XJf3")] = product_id;
     obj[_0x31b760(373, "^J8$")].subscriptions[product_id] = vukenzo;
   } else {
     obj[_0x31b760(362, "JYeS")].subscriptions[_0x31b760(389, "XJf3")] = vukenzo;
@@ -369,14 +369,14 @@ if (match) {
     let parts = key[_0x31b760(370, "!sYB")]("&");
     parts[_0x31b760(386, "XJf3")](_0x563180 => {
       var _0x2d48ba = _0x31b760;
-      obj[_0x2d48ba(364, "!FyN")].entitlements[_0x563180] = duyvinh;
+      obj[_0x2d48ba(364, "!FyN")].entitlements[_0x563180] = phamvu;
     });
   } else {
-    obj[_0x31b760(400, "Zger")][_0x31b760(379, "JPYr")][key] = duyvinh;
+    obj[_0x31b760(400, "Zger")][_0x31b760(379, "JPYr")][key] = phamvu;
   }
 } else {
   obj[_0x31b760(385, "vGhG")][_0x31b760(363, "Z#v]")][_0x31b760(397, "mXiu")] = vukenzo;
-  obj.subscriber[_0x31b760(398, "JqZu")][_0x31b760(378, "ZpT*")] = duyvinh;
+  obj.subscriber[_0x31b760(398, "JqZu")][_0x31b760(378, "ZpT*")] = phamvu;
 }
 console[_0x31b760(394, "!sYB")](_0x31b760(368, "VEJ("));
 $done({
