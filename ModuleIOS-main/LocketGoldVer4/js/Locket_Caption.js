@@ -6,11 +6,11 @@ var DEBUG = false;
 
 // Chip trích dẫn: ["câu", "tác giả"]
 var QUOTES = [
-  ["Love chứ không Lốp", "itsduyah"],
-  ["Cứ tềnh tàng thôi 🍃", "itsduyah"],
-  ["lỗi tại anhh", "itsduyah"],
-  ["Khi sa cơ mới biết ai là bạn", "itsduyah"],
-  ["Nhanh 1 phút, chậm cả đời", "itsduyah"]
+  ["Love chứ không Lốp", "vukenzo"],
+  ["Cứ tềnh tàng thôi 🍃", "vukenzo"],
+  ["lỗi tại anhh", "vukenzo"],
+  ["Khi sa cơ mới biết ai là bạn", "vukenzo"],
+  ["Nhanh 1 phút, chậm cả đời", "vukenzo"]
 ];
 // Chip Tin nóng (LNN Live): sửa dòng tin tuỳ ý
 var NEWS = [
