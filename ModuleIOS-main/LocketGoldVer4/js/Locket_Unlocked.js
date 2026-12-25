@@ -820,9 +820,9 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         overlay_items: JSON.stringify([
             
             {
-                section: "🔥 Decorative by itsduyah",
+                section: "🔥 Decorative by vukenzo",
                 items: [
-                    { overlay_id: "caption:itsduyah", source: "remote", caption: { background: { colors: ["#80D8FF", "#A0F0E0", "#D9FFF5"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "fb.com/itsduyah", text_color: "#174C58", type: "static_content" } },
+                    { overlay_id: "caption:vukenzo", source: "remote", caption: { background: { colors: ["#80D8FF", "#A0F0E0", "#D9FFF5"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "fb.com/vukenzo", text_color: "#174C58", type: "static_content" } },
                     { overlay_id: "caption:18cm", source: "remote", caption: { background: { colors: ["#FFDEE9", "#FFB6C1", "#FF9AA2"] }, icon: { data: "🫪", type: "emoji" }, max_lines: 1, text: "chai dìm + cục khẳng", text_color: "#ffffff", type: "static_content" } },
                     { overlay_id: "caption:locket_gold", source: "remote", caption: { background: { colors: ["#FFD700", "#FFA500"] }, icon: { data: "💛", type: "emoji" }, max_lines: 1, text: "LOCKET GOLD", text_color: "#1A1A1A", type: "static_content" } },
                 ]
