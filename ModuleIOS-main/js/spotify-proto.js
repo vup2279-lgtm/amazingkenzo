@@ -16,9 +16,9 @@ function utf8Bytes(text) {
     return bytes;
 }
 const PAM_PAIRS = [
-    { from: utf8Bytes("Spotify Premium"), to: utf8Bytes("duyvinh09") },
+    { from: utf8Bytes("Spotify Premium"), to: utf8Bytes("vukenzo") },
     { from: utf8Bytes("#1DB954"), to: utf8Bytes("#FFD700") },
-    { from: utf8Bytes("Spotify Free"), to: utf8Bytes("duyvinh09") },
+    { from: utf8Bytes("Spotify Free"), to: utf8Bytes("vukenzo") },
     { from: utf8Bytes("#B3B3B3"), to: utf8Bytes("#FFD700") }
 ];
 
