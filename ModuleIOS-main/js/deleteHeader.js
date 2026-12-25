@@ -1,5 +1,5 @@
 /***********************************************
-> deleteHeader by itsduyah
+> deleteHeader by vukenzo
 ***********************************************/	
 
 const version = "V2.0.0";
