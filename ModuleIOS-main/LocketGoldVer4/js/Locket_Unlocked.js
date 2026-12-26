@@ -50,7 +50,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             image_link: "https://raw.githubusercontent.com/vup2279-lgtm/amazingkenzo/main/ModuleIOS-main/LocketGoldVer4/img/banner.jpeg",
             feature_set: [{
                 title: "Nhớ Follow tít tót: @_ikenzoo nhé ✨",
-                body: "Chúc bạn dùng Locket vui vẻ 🫪"
+                body: "Chúc bạn dùng Locket vui vẻ 😘"
             }],
             primary_button_title: "Xong",
             campaign: "locket_gold_activation_success_20261205",
