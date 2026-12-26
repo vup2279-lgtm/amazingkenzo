@@ -46,8 +46,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag_gradient: true,
             tag_style: "gold_gradient",
             title: "Đã mở khoá Locket Gold 💛",
-            image_url: "https://github.com/vup2279-lgtm/amazingkenzo/blob/main/ModuleIOS-main/LocketGoldVer4/img/banner.jpeg?raw=true",
-            image_link: "https://github.com/vup2279-lgtm/amazingkenzo/blob/main/ModuleIOS-main/LocketGoldVer4/img/banner.jpeg?raw=true",
+            image_url: "https://raw.githubusercontent.com/vup2279-lgtm/amazingkenzo/main/ModuleIOS-main/LocketGoldVer4/img/banner.jpeg",
+            image_link: "https://raw.githubusercontent.com/vup2279-lgtm/amazingkenzo/main/ModuleIOS-main/LocketGoldVer4/img/banner.jpeg",
             feature_set: [{
                 title: "Nhớ Follow tít tót: @_ikenzoo nhé ✨",
                 body: "Chúc bạn dùng Locket vui vẻ 🫪"
